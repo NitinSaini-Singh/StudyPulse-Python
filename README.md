@@ -1,2 +1,12 @@
 # StudyPulse-Python
-A Python project to track study sessions and study hours.
+
+StudyPulse is a Python-based study tracker.
+
+## Features
+- Add study sessions
+- Track study hours
+- Save data using JSON
+- View study reports
+
+## Language
+Python
